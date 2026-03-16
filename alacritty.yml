@@ -1,0 +1,14 @@
+window:
+    padding:
+        x: 0
+        y: 0
+    decorations: buttonless
+    opacity: 0.99
+colors:
+    transparent_background_colors: true
+    primary:
+        background: '#29293d'
+font:
+    size: 15
+    normal:
+      family: MesloLGL Nerd Font Mono
